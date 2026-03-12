@@ -1,0 +1,32 @@
+name: env_scg
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  # Core scientific stack
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  # Single-cell analysis
+  - scanpy
+  - anndata
+  - python-igraph
+  - leidenalg
+  # Integration methods
+  - harmonypy
+  - scanorama
+  # Trajectory & velocity
+  - cellrank=2
+  - scvelo
+  - palantir
+  # Jupyter
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  # mnnpy removed: fails on macOS due to missing OpenMP support in Apple clang
+  # Use harmonypy or scanorama instead (already included above)

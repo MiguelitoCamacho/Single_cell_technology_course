@@ -1,0 +1,28 @@
+# Single-Cell Technology Course — pip requirements
+# Use this ONLY if you cannot use conda (see README for conda instructions)
+# Install with: pip install -r requirements.txt
+
+# Core scientific stack
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+
+# Single-cell analysis
+scanpy[leiden]
+anndata
+
+# Integration methods
+harmonypy
+scanorama
+
+# Trajectory & RNA velocity
+cellrank
+scvelo
+palantir
+
+# Jupyter
+jupyterlab
+ipykernel
+ipywidgets

@@ -1,0 +1,22 @@
+# Miniforge / conda installers (large files, not needed in repo)
+*.sh
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Environment folders (never commit these)
+env/
+venv/
+.env/
+
+# macOS junk
+.DS_Store
+
+# Large data files (download these separately)
+*.h5ad
+*.h5
+*.loom
+data/
